@@ -1,0 +1,60 @@
+server:
+  port: 10002
+  servlet:
+    encoding:
+      charset: utf-8
+      enabled: true
+      force: true
+
+spring:
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3306/life-prediction?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true}
+    username: ${MYSQL_USERNAME:root}
+    password: ${MYSQL_PASSWORD:change-me}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      pool-name: LifePredictionHikariPool
+  application:
+    name: life-prediction-agent
+  ai:
+    zhipuai:
+      api-key: ${ZHIPU_AI_API_KEY:replace-me}
+      base-url: ${ZHIPU_AI_BASE_URL:https://open.bigmodel.cn/api/paas}
+      chat:
+        options:
+          model: ${ZHIPU_AI_CHAT_MODEL:GLM-4-Flash}
+      embedding:
+        options:
+          model: ${ZHIPU_AI_EMBEDDING_MODEL:embedding-3}
+          dimensions: 256
+    vectorstore:
+      redis:
+        initialize-schema: false
+        prefix: ${VECTORSTORE_PREFIX:Botter_rag_prefix}
+        index-name: ${VECTORSTORE_INDEX:Botter_rag_index}
+
+  data:
+    redis:
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:change-me}
+      host: ${REDIS_HOST:127.0.0.1}
+      timeout: 10s
+      lettuce:
+        pool:
+          max-active: 200
+          max-wait: -1ms
+          max-idle: 10
+          min-idle: 0
+
+  http:
+    client:
+      read-timeout: 1000000
+
+spring.ai.mcp.client.enabled: false
+
+internal:
+  data-service-url: ${DATA_SERVICE_URL:http://127.0.0.1:10003}

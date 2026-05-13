@@ -1,0 +1,87 @@
+server:
+  port: 10000
+
+logging:
+  config: classpath:log4j2-spring.xml
+
+spring:
+  application:
+    name: life-prediction-gateway
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:change-me}
+      database: ${REDIS_DATABASE:3}
+      timeout: 10s
+  cloud:
+    gateway:
+      routes:
+        - id: auth-service
+          uri: ${AUTH_SERVICE_URI:lb://life-prediction-auth}
+          predicates:
+            - Path=/auth/**
+          filters:
+            - StripPrefix=1
+        - id: agent-service
+          uri: ${AGENT_SERVICE_URI:lb://life-prediction-agent}
+          predicates:
+            - Path=/ai/**
+          filters:
+            - StripPrefix=1
+        - id: data-service
+          uri: ${DATA_SERVICE_URI:lb://life-prediction-data}
+          predicates:
+            - Path=/data/**
+          filters:
+            - StripPrefix=1
+        - id: health-service
+          uri: ${HEALTH_SERVICE_URI:lb://life-prediction-health}
+          predicates:
+            - Path=/health/**
+          filters:
+            - StripPrefix=1
+        - id: prediction-service
+          uri: ${PREDICTION_SERVICE_URI:lb://life-prediction-prediction}
+          predicates:
+            - Path=/prediction/**
+          filters:
+            - StripPrefix=1
+        - id: prediction-py-service
+          uri: ${PREDICTION_PY_SERVICE_URI:http://127.0.0.1:10004}
+          predicates:
+            - Path=/pre/**
+          filters:
+            - StripPrefix=1
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOriginPatterns: '*'
+            allowed-methods: '*'
+            allowed-headers: '*'
+            allow-credentials: true
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin Access-Control-Allow-Credentials
+      httpclient:
+        response-timeout: 300s
+        pool:
+          type: elastic
+
+sa-token:
+  token-name: satoken
+  timeout: 604800
+  active-timeout: -1
+  is-concurrent: true
+  is-share: false
+  token-style: tik
+  is-log: true
+  token-prefix: ${SA_TOKEN_PREFIX:Botter}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+  endpoint:
+    health:
+      show-details: always

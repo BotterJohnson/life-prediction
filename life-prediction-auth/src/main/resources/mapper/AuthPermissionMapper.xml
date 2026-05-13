@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.botter.auth.mapper.AuthPermissionMapper">
+    <resultMap id="BaseResultMap" type="com.botter.auth.entity.AuthPermissionEntity">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="parent_id" jdbcType="BIGINT" property="parentId"/>
+        <result column="permission_code" jdbcType="VARCHAR" property="permissionCode"/>
+        <result column="permission_name" jdbcType="VARCHAR" property="permissionName"/>
+        <result column="permission_type" jdbcType="TINYINT" property="permissionType"/>
+        <result column="path" jdbcType="VARCHAR" property="path"/>
+        <result column="component" jdbcType="VARCHAR" property="component"/>
+        <result column="icon" jdbcType="VARCHAR" property="icon"/>
+        <result column="api_url" jdbcType="VARCHAR" property="apiUrl"/>
+        <result column="api_method" jdbcType="VARCHAR" property="apiMethod"/>
+        <result column="status" jdbcType="TINYINT" property="status"/>
+        <result column="visible" jdbcType="TINYINT" property="visible"/>
+        <result column="sort" jdbcType="INTEGER" property="sort"/>
+        <result column="remark" jdbcType="VARCHAR" property="remark"/>
+        <result column="creator" jdbcType="BIGINT" property="creator"/>
+        <result column="create_time" jdbcType="TIMESTAMP" property="createTime"/>
+        <result column="updater" jdbcType="BIGINT" property="updater"/>
+        <result column="update_time" jdbcType="TIMESTAMP" property="updateTime"/>
+        <result column="deleted" jdbcType="TINYINT" property="deleted"/>
+        <result column="extend_json" jdbcType="OTHER" property="extendJson"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        `id`, `parent_id`, `permission_code`, `permission_name`, `permission_type`, `path`, `component`, `icon`,
+        `api_url`, `api_method`, `status`, `visible`, `sort`, `remark`, `creator`, `create_time`, `updater`,
+        `update_time`, `deleted`, `extend_json`
+    </sql>
+
+</mapper>

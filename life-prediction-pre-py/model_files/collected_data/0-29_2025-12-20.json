@@ -1,0 +1,74 @@
+[
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 7,
+    "risk_taking_score": 20,
+    "mental_stability": true,
+    "predicted_lifespan": 79.0,
+    "collected_at": "2025-12-20T14:30:38.154970"
+  },
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 7,
+    "risk_taking_score": 20,
+    "mental_stability": true,
+    "predicted_lifespan": 79.0,
+    "collected_at": "2025-12-20T14:31:36.269226"
+  },
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 7,
+    "risk_taking_score": 20,
+    "mental_stability": true,
+    "predicted_lifespan": 79.0,
+    "collected_at": "2025-12-20T14:38:29.727319"
+  },
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 7,
+    "risk_taking_score": 20,
+    "mental_stability": true,
+    "predicted_lifespan": 79.0,
+    "collected_at": "2025-12-20T14:38:59.433668"
+  },
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 7,
+    "risk_taking_score": 20,
+    "mental_stabilit": true,
+    "predicted_lifespan": 79.0,
+    "collected_at": "2025-12-20T14:40:43.954442"
+  },
+  {
+    "age": 25,
+    "parents_avg_age": 80,
+    "grand_longevity": true,
+    "parents_education": 8,
+    "birth_health_score": 9,
+    "current_education": 9,
+    "risk_taking_score": 20,
+    "mental_stability": true,
+    "predicted_lifespan": 78.2,
+    "collected_at": "2025-12-20T14:41:19.201960"
+  }
+]

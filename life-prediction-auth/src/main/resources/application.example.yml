@@ -1,0 +1,73 @@
+server:
+  port: 10001
+
+logging:
+  config: classpath:log4j2-spring.xml
+
+spring:
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3306/life-prediction?useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&allowMultiQueries=true&allowPublicKeyRetrieval=true&useSSL=false&serverTimezone=Asia/Shanghai}
+    username: ${MYSQL_USERNAME:root}
+    password: ${MYSQL_PASSWORD:change-me}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:change-me}
+      host: ${REDIS_HOST:127.0.0.1}
+      timeout: 10s
+      lettuce:
+        pool:
+          max-active: 200
+          max-wait: -1ms
+          max-idle: 10
+          min-idle: 0
+      database: ${REDIS_DATABASE:3}
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 200MB
+  application:
+    name: life-prediction-auth
+
+mybatis-flex:
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+sa-token:
+  token-name: satoken
+  timeout: 604800
+  active-timeout: -1
+  is-concurrent: true
+  is-share: false
+  token-style: tik
+  is-log: true
+  token-prefix: ${SA_TOKEN_PREFIX:Botter}
+
+justauth:
+  enabled: true
+  http-config:
+    timeout: ${JUSTAUTH_HTTP_TIMEOUT:15000}
+    # 如果部署环境无法直连 Google，可按需为指定平台配置代理。
+    # proxy:
+    #   GOOGLE:
+    #     type: ${GOOGLE_PROXY_TYPE:HTTP}
+    #     hostname: ${GOOGLE_PROXY_HOST:127.0.0.1}
+    #     port: ${GOOGLE_PROXY_PORT:7890}
+  type:
+    GITHUB:
+      client-id: ${GITHUB_CLIENT_ID:replace-me}
+      client-secret: ${GITHUB_CLIENT_SECRET:replace-me}
+      redirect-uri: ${GITHUB_REDIRECT_URI:http://127.0.0.1:10000/auth/social/callback/github}
+    GOOGLE:
+      client-id: ${GOOGLE_CLIENT_ID:replace-me}
+      client-secret: ${GOOGLE_CLIENT_SECRET:replace-me}
+      redirect-uri: ${GOOGLE_REDIRECT_URI:http://127.0.0.1:10000/auth/social/callback/google}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+  endpoint:
+    health:
+      show-details: always

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+Gateway 模块的 log4j2 配置
+说明：
+1. 独立完整配置，包含所有 Appender 和 Logger
+2. 支持链路追踪（traceId）和用户ID追踪（userId）
+3. 专门针对 WebFlux 响应式环境优化
+-->
+<Configuration status="WARN" monitorInterval="30">
+    <Properties>
+        <!-- 控制台带颜色格式：级别用不同颜色高亮，添加线程名 -->
+        <Property name="CONSOLE_PATTERN">%d{HH:mm:ss} %highlight{%-5level}{FATAL=red blink, ERROR=red bold, WARN=yellow bold, INFO=green, DEBUG=cyan, TRACE=blue} %style{[%t]}{yellow} %style{[%X{traceId}]}{magenta} %style{[%X{userId}]}{blue} %style{%logger{30}}{cyan} - %msg%n</Property>
+        <!-- 文件输出格式（无颜色） -->
+        <Property name="FILE_PATTERN">%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level [traceId:%X{traceId}] [userId:%X{userId}] %logger{36} - %msg%n</Property>
+        <Property name="LOG_PATH">logs/gateway</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- 控制台输出（带颜色） -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${CONSOLE_PATTERN}" disableAnsi="false"/>
+        </Console>
+
+        <!-- 应用日志文件（滚动策略） -->
+        <RollingFile name="RollingFile" fileName="${LOG_PATH}/gateway.log"
+                     filePattern="${LOG_PATH}/gateway-%d{yyyy-MM-dd}-%i.log">
+            <PatternLayout pattern="${FILE_PATTERN}"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+
+        <!-- 错误日志文件 -->
+        <RollingFile name="ErrorFile" fileName="${LOG_PATH}/error.log"
+                     filePattern="${LOG_PATH}/error-%d{yyyy-MM-dd}-%i.log">
+            <PatternLayout pattern="${FILE_PATTERN}"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+            <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+        </RollingFile>
+
+        <!-- 请求追踪日志文件 -->
+        <RollingFile name="TraceFile" fileName="${LOG_PATH}/trace.log"
+                     filePattern="${LOG_PATH}/trace-%d{yyyy-MM-dd}-%i.log">
+            <PatternLayout pattern="${FILE_PATTERN}"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- 根日志记录器 -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+            <AppenderRef ref="ErrorFile"/>
+        </Root>
+
+        <!-- Gateway 业务日志 -->
+        <Logger name="com.botter.gateway" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+            <AppenderRef ref="TraceFile"/>
+        </Logger>
+
+        <!-- Common 模块日志 -->
+        <Logger name="com.botter.common" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+        </Logger>
+
+        <!-- Spring Cloud Gateway 日志 -->
+        <Logger name="org.springframework.cloud.gateway" level="INFO" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+        </Logger>
+
+        <!-- Reactor Netty 日志（减少噪音） -->
+        <Logger name="reactor.netty" level="WARN" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <!-- Nacos 日志 -->
+        <Logger name="com.alibaba.nacos" level="INFO" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFile"/>
+        </Logger>
+
+        <!-- Spring Framework 日志 -->
+        <Logger name="org.springframework" level="WARN" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+    </Loggers>
+</Configuration>

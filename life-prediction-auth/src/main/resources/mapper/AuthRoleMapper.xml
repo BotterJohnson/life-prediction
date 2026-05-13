@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.botter.auth.mapper.AuthRoleMapper">
+    <resultMap id="BaseResultMap" type="com.botter.auth.entity.AuthRoleEntity">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="role_code" jdbcType="VARCHAR" property="roleCode"/>
+        <result column="role_name" jdbcType="VARCHAR" property="roleName"/>
+        <result column="role_level" jdbcType="INTEGER" property="roleLevel"/>
+        <result column="scope_type" jdbcType="TINYINT" property="scopeType"/>
+        <result column="status" jdbcType="TINYINT" property="status"/>
+        <result column="is_system" jdbcType="TINYINT" property="isSystem"/>
+        <result column="sort" jdbcType="INTEGER" property="sort"/>
+        <result column="remark" jdbcType="VARCHAR" property="remark"/>
+        <result column="creator" jdbcType="BIGINT" property="creator"/>
+        <result column="create_time" jdbcType="TIMESTAMP" property="createTime"/>
+        <result column="updater" jdbcType="BIGINT" property="updater"/>
+        <result column="update_time" jdbcType="TIMESTAMP" property="updateTime"/>
+        <result column="deleted" jdbcType="TINYINT" property="deleted"/>
+        <result column="extend_json" jdbcType="OTHER" property="extendJson"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        `id`, `role_code`, `role_name`, `role_level`, `scope_type`, `status`, `is_system`, `sort`, `remark`, `creator`,
+        `create_time`, `updater`, `update_time`, `deleted`, `extend_json`
+    </sql>
+
+</mapper>

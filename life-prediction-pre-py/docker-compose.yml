@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # 预测服务
+  prediction-service:
+    build: .
+    container_name: life-prediction-pre-py
+    ports:
+      - "10003:10003"
+    environment:
+      - NACOS_SERVER=host.docker.internal:8848
+      - REDIS_HOST=host.docker.internal
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=change-me
+    volumes:
+      - ./model_files:/app/model_files
+    restart: unless-stopped
+    networks:
+      - prediction-network
+
+  # Celery Worker (异步任务)
+  celery-worker:
+    build: .
+    container_name: prediction-celery-worker
+    command: celery -A app.tasks.prediction_task worker --loglevel=info
+    environment:
+      - CELERY_BROKER_URL=redis://host.docker.internal:6379/4
+      - CELERY_RESULT_BACKEND=redis://host.docker.internal:6379/5
+      - REDIS_HOST=host.docker.internal
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=change-me
+    volumes:
+      - ./model_files:/app/model_files
+    depends_on:
+      - prediction-service
+    restart: unless-stopped
+    networks:
+      - prediction-network
+
+networks:
+  prediction-network:
+    driver: bridge

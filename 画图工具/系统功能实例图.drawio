@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="第 1 页" id="CkcIccxYBjZcquCgSGJl">
+    <mxGraphModel dx="1092" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="寿命预测系统" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-38" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="0QbfnHhPz7HpY-64wtGb-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="170" as="sourcePoint" />
+            <mxPoint x="425" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-39" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="170" as="sourcePoint" />
+            <mxPoint x="609" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-40" edge="1" parent="1" source="0QbfnHhPz7HpY-64wtGb-41" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="240" as="sourcePoint" />
+            <mxPoint x="180" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="普通用户" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="管理员" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="超级管理员" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-45" edge="1" parent="1" source="0QbfnHhPz7HpY-64wtGb-42" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="364" y="220" as="sourcePoint" />
+            <mxPoint x="440" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-46" edge="1" parent="1" source="0QbfnHhPz7HpY-64wtGb-44" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="220" as="sourcePoint" />
+            <mxPoint x="610" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-47" parent="1" style="whiteSpace=wrap;html=1;" value="个&lt;div&gt;人&lt;/div&gt;&lt;div&gt;信&lt;/div&gt;&lt;div&gt;息&lt;/div&gt;&lt;div&gt;管&lt;/div&gt;&lt;div&gt;理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="90" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-48" parent="1" style="whiteSpace=wrap;html=1;" value="核&lt;div&gt;心&lt;/div&gt;&lt;div&gt;寿&lt;/div&gt;&lt;div&gt;命&lt;/div&gt;&lt;div&gt;预&lt;/div&gt;&lt;div&gt;测&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="140" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-49" parent="1" style="whiteSpace=wrap;html=1;" value="寿&lt;div&gt;命&lt;/div&gt;&lt;div&gt;分&lt;/div&gt;&lt;div&gt;析&lt;/div&gt;&lt;div&gt;可&lt;/div&gt;&lt;div&gt;视&lt;/div&gt;&lt;div&gt;化&lt;/div&gt;&lt;div&gt;看&lt;/div&gt;&lt;div&gt;板&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="190" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-50" parent="1" style="whiteSpace=wrap;html=1;" value="寿&lt;div&gt;命&lt;/div&gt;&lt;div&gt;预&lt;/div&gt;&lt;div&gt;测&lt;/div&gt;&lt;div&gt;助&lt;/div&gt;&lt;div&gt;手&lt;/div&gt;&lt;div&gt;的&lt;/div&gt;&lt;div&gt;使&lt;/div&gt;&lt;div&gt;用&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="240" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-52" parent="1" style="whiteSpace=wrap;html=1;" value="用&lt;div&gt;户&lt;/div&gt;&lt;div&gt;管&lt;/div&gt;&lt;div&gt;理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="340" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-53" parent="1" style="whiteSpace=wrap;html=1;" value="菜&lt;div&gt;单&lt;/div&gt;&lt;div&gt;管&lt;/div&gt;&lt;div&gt;理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="394" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-54" parent="1" style="whiteSpace=wrap;html=1;" value="权&lt;div&gt;限&lt;/div&gt;&lt;div&gt;管&lt;/div&gt;&lt;div&gt;理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="450" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-55" parent="1" style="whiteSpace=wrap;html=1;" value="日&lt;br&gt;志&lt;br&gt;信&lt;div&gt;息&lt;/div&gt;&lt;div&gt;查&lt;/div&gt;&lt;div&gt;看&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="500" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-56" parent="1" style="whiteSpace=wrap;html=1;" value="拥&lt;br&gt;有&lt;div&gt;系&lt;/div&gt;&lt;div&gt;统&lt;/div&gt;&lt;div&gt;的&lt;/div&gt;&lt;div&gt;绝&lt;/div&gt;&lt;div&gt;对&lt;/div&gt;&lt;div&gt;控制&lt;/div&gt;&lt;div&gt;权&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="40" x="600" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-57" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;rotation=90;" value="" vertex="1">
+          <mxGeometry height="170" width="20" x="175" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-58" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;rotation=90;" value="" vertex="1">
+          <mxGeometry height="170" width="20" x="430" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="0QbfnHhPz7HpY-64wtGb-60" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;rotation=90;" value="" vertex="1">
+          <mxGeometry height="80" width="20" x="610" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

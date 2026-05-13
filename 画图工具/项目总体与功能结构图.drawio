@@ -1,0 +1,704 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1" pages="5">
+  <diagram name="项目总体结构图" id="project-structure-page">
+    <mxGraphModel dx="1554" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1_root" value="寿命预测系统" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="485" y="20" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_user" value="用户终端&lt;div&gt;浏览器 / 管理后台&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="500" y="110" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_fe" value="Web 前端&lt;div&gt;life-prediction-web&lt;/div&gt;&lt;div&gt;Vue3 + TypeScript&lt;/div&gt;&lt;div&gt;页面交互 / 图表展示&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="455" y="205" width="260" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_gw" value="API 网关&lt;div&gt;life-prediction-gateway&lt;/div&gt;&lt;div&gt;统一路由 / 鉴权 / 跨域处理&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="455" y="330" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_auth" value="认证授权服务&lt;div&gt;life-prediction-auth&lt;/div&gt;&lt;div&gt;用户 / 角色 / 菜单 / 权限 / 日志&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="455" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_data" value="数据服务&lt;div&gt;life-prediction-data&lt;/div&gt;&lt;div&gt;健康数据 / 体检报告 / 问卷 / 健康计划&lt;/div&gt;&lt;div&gt;国家寿命数据&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="285" y="455" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_agent" value="AI 智能体服务&lt;div&gt;life-prediction-agent&lt;/div&gt;&lt;div&gt;对话问答 / 会话管理 / 工具调用&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="510" y="455" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_py" value="Python 预测服务&lt;div&gt;life-prediction-pre-py&lt;/div&gt;&lt;div&gt;寿命预测 / 异步任务 / 报告解析&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="735" y="455" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ext" value="预留扩展路由&lt;div&gt;health / prediction&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="345" width="150" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_common" value="公共支撑模块&lt;div&gt;life-prediction-common&lt;/div&gt;&lt;div&gt;统一返回 / 全局异常 / TraceId / MyBatis-Flex 配置&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="585" width="470" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_mysql" value="MySQL&lt;div&gt;业务数据 / 聊天记录&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="55" y="705" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_redis" value="Redis&lt;div&gt;Token / 缓存 / Celery 队列&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="255" y="705" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_nacos" value="Nacos&lt;div&gt;注册中心 / 配置中心&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="455" y="705" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_llm" value="智谱大模型&lt;div&gt;AI 对话 / 报告理解&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="655" y="705" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_model" value="模型文件&lt;div&gt;年龄分层寿命预测模型&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="855" y="705" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_caption" value="图 5.1 项目总体结构图" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="434" y="775" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_root" target="p1_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_user" target="p1_fe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_fe" target="p1_gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_gw" target="p1_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_gw" target="p1_data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_gw" target="p1_agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_gw" target="p1_py">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=classic;endFill=0;" edge="1" parent="1" source="p1_gw" target="p1_ext">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="p1_common" target="p1_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="p1_common" target="p1_data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="p1_common" target="p1_agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="p1_common" target="p1_gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_auth" target="p1_mysql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_auth" target="p1_redis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_auth" target="p1_nacos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_data" target="p1_mysql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_data" target="p1_redis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_data" target="p1_nacos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_agent" target="p1_mysql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_agent" target="p1_redis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_agent" target="p1_nacos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_agent" target="p1_llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_py" target="p1_redis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_py" target="p1_nacos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_py" target="p1_llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_e26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;" edge="1" parent="1" source="p1_py" target="p1_model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="系统功能结构图" id="function-structure-page">
+    <mxGraphModel dx="1042" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2_root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;fontStyle=1;strokeWidth=2;" value="寿命预测系统" vertex="1">
+          <mxGeometry height="54" width="180" x="495" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_role_user" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="普通用户" vertex="1">
+          <mxGeometry height="60" width="220" x="85" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_role_admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="管理员" vertex="1">
+          <mxGeometry height="60" width="220" x="475" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_role_root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="超级管理员" vertex="1">
+          <mxGeometry height="60" width="220" x="865" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_group_user" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;dashed=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=8;fillColor=none;" value="普通用户功能" vertex="1">
+          <mxGeometry height="490" width="310" x="40" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_group_admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;dashed=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=8;fillColor=none;" value="管理员功能" vertex="1">
+          <mxGeometry height="370" width="310" x="430" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_group_root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;dashed=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=8;fillColor=none;" value="超级管理员功能" vertex="1">
+          <mxGeometry height="260" width="310" x="820" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;verticalAlign=middle;direction=south;align=center;textDirection=vertical-lr;fontSize=16;" value="登录注册" vertex="1">
+          <mxGeometry height="80" width="56" x="72" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="首页展示" vertex="1">
+          <mxGeometry height="56" width="80" x="155" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="仪表盘分析" vertex="1">
+          <mxGeometry height="56" width="80" x="250" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="个人健康数据&lt;div&gt;管理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="80" x="60" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="体检报告&lt;div&gt;管理与解析&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="80" x="155" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="国家寿命数据&lt;div&gt;查询与对比&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="80" x="250" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="问卷填写与&lt;div&gt;寿命预测&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="80" x="60" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="健康计划&lt;div&gt;生成与执行&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="80" x="155" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="AI 健康助手" vertex="1">
+          <mxGeometry height="62" width="80" x="250" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_u10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="个人设置" vertex="1">
+          <mxGeometry height="56" width="80" x="155" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="用户管理" vertex="1">
+          <mxGeometry height="58" width="110" x="460" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="角色管理" vertex="1">
+          <mxGeometry height="58" width="110" x="600" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="菜单管理" vertex="1">
+          <mxGeometry height="58" width="110" x="460" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="权限管理" vertex="1">
+          <mxGeometry height="58" width="110" x="600" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="问卷管理" vertex="1">
+          <mxGeometry height="58" width="110" x="460" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_a6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="操作日志查看" vertex="1">
+          <mxGeometry height="58" width="110" x="600" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_r1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="管理员全部功能" vertex="1">
+          <mxGeometry height="58" width="110" x="850" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_r2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="系统级权限控制" vertex="1">
+          <mxGeometry height="58" width="110" x="990" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_r3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="高权限角色分配" vertex="1">
+          <mxGeometry height="58" width="110" x="850" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_r4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="日志清理与&lt;div&gt;安全审计&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="110" x="990" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_caption" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" value="图 5.2 系统功能结构图" vertex="1">
+          <mxGeometry height="30" width="300" x="434" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e1" edge="1" parent="1" source="p2_root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_role_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e2" edge="1" parent="1" source="p2_root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_role_admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e3" edge="1" parent="1" source="p2_root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_role_root">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e4" edge="1" parent="1" source="p2_role_user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_group_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e5" edge="1" parent="1" source="p2_role_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_group_admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e6" edge="1" parent="1" source="p2_role_root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="p2_group_root">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="系统功能结构图 的副本" id="W-esAr55UYyEQjWfnXZJ">
+    <mxGraphModel dx="1507" dy="906" grid="0" gridSize="10" guides="0" tooltips="0" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1390" pageHeight="980" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="DyOgiwD817OczvvkLGEU-0" />
+        <mxCell id="DyOgiwD817OczvvkLGEU-1" parent="DyOgiwD817OczvvkLGEU-0" />
+        <mxCell id="DyOgiwD817OczvvkLGEU-2" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;fontStyle=1;strokeWidth=2;" value="寿命预测系统" vertex="1">
+          <mxGeometry height="54" width="180" x="607" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-3" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="普通用户" vertex="1">
+          <mxGeometry height="60" width="220" x="292" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-5" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="管理员" vertex="1">
+          <mxGeometry height="60" width="220" x="973" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-9" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;verticalAlign=middle;direction=south;align=center;textDirection=vertical-lr;fontSize=16;imageWidth=24;imageHeight=24;" value="登录注册" vertex="1">
+          <mxGeometry height="125" width="58" x="122" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-10" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;horizontal=1;textDirection=vertical-rl;fillColor=default;rotation=0;" value="首页展示" vertex="1">
+          <mxGeometry height="125" width="58" x="192" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-11" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;textDirection=vertical-lr;" value="仪表盘分析" vertex="1">
+          <mxGeometry height="125" width="58" x="262" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-12" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="个人健康&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;管理&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="58" x="472" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-13" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="体检报告&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;解析&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="58" x="546" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-14" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="国家寿命&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;对比&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="58" x="402" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-15" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="&lt;div&gt;寿命预测&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="58" x="622" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-16" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="健康计划&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;生成&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="58" x="762" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-17" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="AI 健康助手" vertex="1">
+          <mxGeometry height="125" width="58" x="332" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-18" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="个人设置" vertex="1">
+          <mxGeometry height="125" width="58" x="692" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-19" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="用户管理" vertex="1">
+          <mxGeometry height="125" width="58" x="872" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-20" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="角色管理" vertex="1">
+          <mxGeometry height="125" width="58" x="1082" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-21" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="菜单管理" vertex="1">
+          <mxGeometry height="125" width="58" x="942" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-22" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="权限管理" vertex="1">
+          <mxGeometry height="125" width="58" x="1152" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-23" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="问卷管理" vertex="1">
+          <mxGeometry height="125" width="58" x="1012" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-24" parent="DyOgiwD817OczvvkLGEU-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;textDirection=vertical-lr;" value="操作日志查看" vertex="1">
+          <mxGeometry height="125" width="58" x="1223" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-29" parent="DyOgiwD817OczvvkLGEU-1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" value="图 5.2 系统功能结构图" vertex="1">
+          <mxGeometry height="30" width="300" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-30" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="DyOgiwD817OczvvkLGEU-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-32" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="DyOgiwD817OczvvkLGEU-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-33" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="DyOgiwD817OczvvkLGEU-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="152" y="233" />
+            </Array>
+            <mxPoint x="152" y="316" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DyOgiwD817OczvvkLGEU-35" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="DyOgiwD817OczvvkLGEU-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="971" y="236" />
+            </Array>
+            <mxPoint x="1087" y="261" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-6" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="221" y="233" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="152" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-7" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="292" y="233" />
+              <mxPoint x="292" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="221" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-9" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="362" y="233" />
+              <mxPoint x="362" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="291" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-11" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="432" y="233" />
+              <mxPoint x="432" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="361" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-12" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="502" y="233" />
+              <mxPoint x="502" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="431" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-13" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="572" y="233" />
+              <mxPoint x="572" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="501" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-14" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="652" y="233" />
+              <mxPoint x="652" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="575" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-15" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="722" y="233" />
+              <mxPoint x="722" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="651" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="STMaN4jPvZlMBUyz5-96-16" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="233" />
+              <mxPoint x="792" y="233" />
+              <mxPoint x="792" y="321" />
+            </Array>
+            <mxPoint x="402" y="206" as="sourcePoint" />
+            <mxPoint x="721" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-1" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="901" y="236" />
+            </Array>
+            <mxPoint x="1087" y="261" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-6" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="1042" y="236" />
+              <mxPoint x="1042" y="321" />
+            </Array>
+            <mxPoint x="1087" y="221" as="sourcePoint" />
+            <mxPoint x="971" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-7" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="1112" y="236" />
+              <mxPoint x="1112" y="321" />
+            </Array>
+            <mxPoint x="1087" y="221" as="sourcePoint" />
+            <mxPoint x="1041" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-10" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="1182" y="236" />
+              <mxPoint x="1182" y="321" />
+            </Array>
+            <mxPoint x="1087" y="221" as="sourcePoint" />
+            <mxPoint x="1111" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-12" edge="1" parent="DyOgiwD817OczvvkLGEU-1" source="DyOgiwD817OczvvkLGEU-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DyOgiwD817OczvvkLGEU-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1087" y="236" />
+              <mxPoint x="1252" y="236" />
+            </Array>
+            <mxPoint x="1087" y="221" as="sourcePoint" />
+            <mxPoint x="1181" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbhfwNkS50cNkx5YykI3-13" parent="DyOgiwD817OczvvkLGEU-1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" value="图 5.2 系统功能结构图" vertex="1">
+          <mxGeometry height="30" width="300" x="389" y="637" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="系统功能结构图 的副本" id="v_Umlzol59TdeJWOxqSM">
+    <mxGraphModel dx="1226" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-0" />
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-1" parent="pTIkcgUpNlbWYs-Nla2D-0" />
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-2" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;fontStyle=1;strokeWidth=2;" value="寿命预测系统" vertex="1">
+          <mxGeometry height="54" width="180" x="495" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-3" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="普通用户" vertex="1">
+          <mxGeometry height="60" width="220" x="85" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-5" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;" value="管理员" vertex="1">
+          <mxGeometry height="60" width="220" x="865" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-9" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;horizontal=1;verticalAlign=middle;direction=south;align=center;fontSize=15;whiteSpace=wrap;html=1;autosizeText=0;" value="登录注册" vertex="1">
+          <mxGeometry height="101" width="26" x="54" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-10" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="首页展示" vertex="1">
+          <mxGeometry height="102" width="30" x="100" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-11" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;fillColor=default;" value="仪表盘分析" vertex="1">
+          <mxGeometry height="101" width="30" x="150" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-12" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;fillColor=default;" value="个人数据&lt;div&gt;管理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="20" x="236" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-13" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="体检报告&lt;div&gt;解析&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="20" x="271" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-14" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="国家寿命&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;对比&lt;/span&gt;" vertex="1">
+          <mxGeometry height="87" width="20" x="301" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-15" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="&lt;div&gt;寿命预测&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="20" x="371" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-16" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="健康计划&lt;div&gt;生成&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="25" x="406" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-17" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="AI 健康助手" vertex="1">
+          <mxGeometry height="87" width="20" x="441" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-18" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="个人设置" vertex="1">
+          <mxGeometry height="101" width="15" x="481" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-19" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="用户管理" vertex="1">
+          <mxGeometry height="58" width="110" x="850" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-20" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="角色管理" vertex="1">
+          <mxGeometry height="58" width="110" x="990" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-21" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="菜单管理" vertex="1">
+          <mxGeometry height="58" width="110" x="850" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-22" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="权限管理" vertex="1">
+          <mxGeometry height="58" width="110" x="990" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-23" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="问卷管理" vertex="1">
+          <mxGeometry height="58" width="110" x="850" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-24" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="操作日志查看" vertex="1">
+          <mxGeometry height="58" width="110" x="990" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-25" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="管理员全部功能" vertex="1">
+          <mxGeometry height="58" width="110" x="900" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-26" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="系统级权限控制" vertex="1">
+          <mxGeometry height="58" width="110" x="1040" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-27" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="高权限角色分配" vertex="1">
+          <mxGeometry height="58" width="110" x="900" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-28" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="日志清理与&lt;div&gt;安全审计&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="110" x="1040" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-29" parent="pTIkcgUpNlbWYs-Nla2D-1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" value="图 5.2 系统功能结构图" vertex="1">
+          <mxGeometry height="30" width="300" x="434" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-30" edge="1" parent="pTIkcgUpNlbWYs-Nla2D-1" source="pTIkcgUpNlbWYs-Nla2D-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="pTIkcgUpNlbWYs-Nla2D-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-32" edge="1" parent="pTIkcgUpNlbWYs-Nla2D-1" source="pTIkcgUpNlbWYs-Nla2D-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" target="pTIkcgUpNlbWYs-Nla2D-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-33" edge="1" parent="pTIkcgUpNlbWYs-Nla2D-1" source="pTIkcgUpNlbWYs-Nla2D-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="195" y="235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pTIkcgUpNlbWYs-Nla2D-35" edge="1" parent="pTIkcgUpNlbWYs-Nla2D-1" source="pTIkcgUpNlbWYs-Nla2D-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="975" y="235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xba8ntbp-YXAuXS9Ros8-0" parent="pTIkcgUpNlbWYs-Nla2D-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="问卷填写" vertex="1">
+          <mxGeometry height="87" width="20" x="336" y="289" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="系统架构图" id="system-architecture-page">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;labelBackgroundColor=none;" value="寿命预测系统分层架构图" vertex="1">
+          <mxGeometry height="30" width="380" x="1398" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_layer1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeWidth=2;labelBackgroundColor=none;" value="接入与表示层" vertex="1">
+          <mxGeometry height="110" width="1050" x="1064" y="-90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_client" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;" value="用户终端&lt;div&gt;PC 浏览器 / 管理端&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="1164" y="-52" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_front" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;" value="前端应用&lt;div&gt;life-prediction-web&lt;/div&gt;&lt;div&gt;Vue3 + TypeScript&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="210" x="1504" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_route_label" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;strokeColor=none;fillColor=none;labelBackgroundColor=none;" value="HTTP / HTTPS" vertex="1">
+          <mxGeometry height="22" width="110" x="1369" y="-38" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_layer2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeWidth=2;labelBackgroundColor=none;" value="网关接入层" vertex="1">
+          <mxGeometry height="100" width="1050" x="1064" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_gateway" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;" value="Spring Cloud Gateway&lt;div&gt;life-prediction-gateway&lt;/div&gt;&lt;div&gt;统一路由 / 统一鉴权 / 跨域处理&lt;/div&gt;&lt;div&gt;全局过滤器 / SSE 转发&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="510" x="1334" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_layer3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeWidth=2;labelBackgroundColor=none;" value="业务服务层" vertex="1">
+          <mxGeometry height="235" width="1050" x="1050" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_bus_label" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;strokeColor=none;fillColor=none;labelBackgroundColor=none;" value="统一业务路由分发" vertex="1">
+          <mxGeometry height="20" width="190" x="1494" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_auth" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="认证授权服务&lt;div&gt;life-prediction-auth&lt;/div&gt;&lt;div&gt;登录注册 / RBAC / 菜单权限 / 操作日志&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="200" x="1094" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_data" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="数据服务&lt;div&gt;life-prediction-data&lt;/div&gt;&lt;div&gt;个人健康数据 / 体检报告 / 问卷 / 健康计划&lt;/div&gt;&lt;div&gt;国家寿命数据 / 仪表盘统计&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="210" x="1344" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_agent" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="AI 智能体服务&lt;div&gt;life-prediction-agent&lt;/div&gt;&lt;div&gt;智能问答 / 会话管理 / 健康数据工具调用&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="200" x="1604" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_py" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="Python 预测服务&lt;div&gt;life-prediction-pre-py&lt;/div&gt;&lt;div&gt;寿命预测 / 异步任务 / 体检报告 AI 解析&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="200" x="1854" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_common" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;dashed=1;labelBackgroundColor=none;" value="公共模块：life-prediction-common&lt;div&gt;统一返回 / 全局异常 / TraceId / MyBatis-Flex 配置&lt;/div&gt;&lt;div&gt;供各 Java 微服务共享复用&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="550" x="1314" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_layer4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeWidth=2;labelBackgroundColor=none;" value="基础设施层" vertex="1">
+          <mxGeometry height="157" width="1050" x="1061" y="463" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_infra_note" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;dashed=1;labelBackgroundColor=none;" value="统一存储、缓存、注册配置与模型能力支撑" vertex="1">
+          <mxGeometry height="34" width="380" x="1399" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_mysql" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="MySQL&lt;div&gt;业务库 / 聊天记录&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1094" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_redis" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="Redis&lt;div&gt;Token / 缓存 / Celery 队列&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1294" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_nacos" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="Nacos&lt;div&gt;服务注册 / 配置管理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1494" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_llm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="智谱大模型&lt;div&gt;AI 对话 / 文本理解&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1694" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_model" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;labelBackgroundColor=none;" value="模型文件&lt;div&gt;年龄分层寿命预测模型&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="1894" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_caption" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;labelBackgroundColor=none;" value="图 5.3 系统架构图" vertex="1">
+          <mxGeometry height="24" width="260" x="1464" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_e1" edge="1" parent="1" source="p3_client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;labelBackgroundColor=none;fontColor=default;" target="p3_front">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_e2" edge="1" parent="1" source="p3_front" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;labelBackgroundColor=none;fontColor=default;" target="p3_gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_bus" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=2;labelBackgroundColor=none;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1144" y="210" as="sourcePoint" />
+            <mxPoint x="2004" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e3" edge="1" parent="1" source="p3_gateway" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;labelBackgroundColor=none;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1589" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;fontColor=default;" target="p3_auth">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1194" y="210" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;fontColor=default;" target="p3_data">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1449" y="210" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;fontColor=default;" target="p3_agent">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1704" y="210" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;fontColor=default;" target="p3_py">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1954" y="210" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_e8" edge="1" parent="1" source="p3_common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;labelBackgroundColor=none;fontColor=default;" target="p3_infra_note">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

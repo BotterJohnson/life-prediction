@@ -1,0 +1,550 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1" pages="10">
+  <diagram id="uc-auth" name="用户认证与账户模块用例图">
+    <mxGraphModel dx="1895" dy="1462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="auth_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="用户认证与账户模块用例图" vertex="1">
+          <mxGeometry height="30" width="320" x="560" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="用户" vertex="1">
+          <mxGeometry height="140" width="70" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" value="用户认证与账户模块" vertex="1">
+          <mxGeometry height="680" width="1180" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_main" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="账户管理" vertex="1">
+          <mxGeometry height="64" width="170" x="120" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc1" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="用户注册" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc2" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="用户登录" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc3" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="查看个人信息" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc4" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="修改账户资料" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc5" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="修改登录密码" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_uc6" parent="auth_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="安全退出登录" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e0" edge="1" parent="1" source="auth_actor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" target="auth_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e1" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e2" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e3" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e4" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e5" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_e6" edge="1" parent="1" source="auth_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="auth_uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-system" name="系统管理模块用例图">
+    <mxGraphModel dx="1489" dy="1149" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0s" />
+        <mxCell id="1s" parent="0s" />
+        <mxCell id="sys_title" parent="1s" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="系统管理模块用例图" vertex="1">
+          <mxGeometry height="30" width="320" x="560" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_actor" parent="1s" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="管理员" vertex="1">
+          <mxGeometry height="140" width="70" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_boundary" parent="1s" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" value="系统管理模块" vertex="1">
+          <mxGeometry height="680" width="1180" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_main" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="系统管理" vertex="1">
+          <mxGeometry height="64" width="170" x="120" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc1" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="用户管理" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc2" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="角色管理" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc3" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="权限管理" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc4" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="菜单管理" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc5" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="问卷管理" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_uc6" parent="sys_boundary" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="操作日志查询" vertex="1">
+          <mxGeometry height="56" width="190" x="520" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e0" edge="1" parent="1s" source="sys_actor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" target="sys_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e1" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e2" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e3" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e4" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e5" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_e6" edge="1" parent="1s" source="sys_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="sys_uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-health" name="个人健康数据模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0h" />
+        <mxCell id="1h" parent="0h" />
+        <mxCell id="health_title" value="个人健康数据模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1h">
+          <mxGeometry x="540" y="20" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="health_actor" value="用户" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1h">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="health_boundary" value="个人健康数据模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1h">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="health_main" value="健康数据管理" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="health_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="health_uc1" value="新增健康数据" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="health_boundary">
+          <mxGeometry x="520" y="90" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="health_uc2" value="编辑健康数据" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="health_boundary">
+          <mxGeometry x="520" y="210" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="health_uc3" value="查看历史记录" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="health_boundary">
+          <mxGeometry x="520" y="330" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="health_uc4" value="删除健康记录" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="health_boundary">
+          <mxGeometry x="520" y="450" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="health_uc5" value="查看指标趋势" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="health_boundary">
+          <mxGeometry x="520" y="570" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1h" source="health_actor" target="health_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1h" source="health_main" target="health_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1h" source="health_main" target="health_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1h" source="health_main" target="health_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1h" source="health_main" target="health_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="health_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1h" source="health_main" target="health_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-checkup" name="体检报告模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0c" />
+        <mxCell id="1c" parent="0c" />
+        <mxCell id="check_title" value="体检报告模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1c">
+          <mxGeometry x="560" y="20" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="check_actor" value="用户" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1c">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="check_boundary" value="体检报告模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1c">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="check_main" value="体检报告管理" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="check_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="check_uc1" value="上传体检报告" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="check_boundary">
+          <mxGeometry x="520" y="90" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="check_uc2" value="查看报告详情" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="check_boundary">
+          <mxGeometry x="520" y="210" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="check_uc3" value="编辑报告数据" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="check_boundary">
+          <mxGeometry x="520" y="330" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="check_uc4" value="删除体检报告" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="check_boundary">
+          <mxGeometry x="520" y="450" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="check_uc5" value="查看异常指标" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="check_boundary">
+          <mxGeometry x="520" y="570" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1c" source="check_actor" target="check_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1c" source="check_main" target="check_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1c" source="check_main" target="check_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1c" source="check_main" target="check_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1c" source="check_main" target="check_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1c" source="check_main" target="check_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-pred" name="寿命预测与问卷模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0p" />
+        <mxCell id="1p" parent="0p" />
+        <mxCell id="pred_title" value="寿命预测与问卷模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1p">
+          <mxGeometry x="530" y="20" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_actor" value="用户" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1p">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_boundary" value="寿命预测与问卷模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1p">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_main" value="寿命预测" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc1" value="填写预测问卷" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="70" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc2" value="提交预测参数" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="180" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc3" value="查看预测结果" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="290" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc4" value="查看风险因素" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="400" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc5" value="获取健康建议" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="510" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_uc6" value="查看历史预测记录" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="pred_boundary">
+          <mxGeometry x="520" y="620" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1p" source="pred_actor" target="pred_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pred_e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1p" source="pred_main" target="pred_uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-plan" name="健康计划与仪表盘模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0pl" />
+        <mxCell id="1pl" parent="0pl" />
+        <mxCell id="plan_title" value="健康计划与仪表盘模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1pl">
+          <mxGeometry x="520" y="20" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_actor" value="用户" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1pl">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_boundary" value="健康计划与仪表盘模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1pl">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_main" value="健康管理" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_uc1" value="查看健康仪表盘" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="520" y="90" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_uc2" value="生成健康计划" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="520" y="210" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_uc3" value="查看计划详情" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="520" y="330" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_uc4" value="更新计划状态" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="520" y="450" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_uc5" value="查看健康建议" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="plan_boundary">
+          <mxGeometry x="520" y="570" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1pl" source="plan_actor" target="plan_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1pl" source="plan_main" target="plan_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1pl" source="plan_main" target="plan_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1pl" source="plan_main" target="plan_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1pl" source="plan_main" target="plan_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="plan_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1pl" source="plan_main" target="plan_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-ai" name="AI健康助手模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0ai" />
+        <mxCell id="1ai" parent="0ai" />
+        <mxCell id="ai_title" value="AI健康助手模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1ai">
+          <mxGeometry x="550" y="20" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_actor" value="用户" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1ai">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_boundary" value="AI健康助手模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1ai">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_main" value="AI健康咨询" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_uc1" value="新建会话" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="520" y="90" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_uc2" value="发送咨询消息" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="520" y="210" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_uc3" value="查看历史会话" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="520" y="330" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_uc4" value="获取健康建议" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="520" y="450" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_uc5" value="删除历史会话" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="ai_boundary">
+          <mxGeometry x="520" y="570" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1ai" source="ai_actor" target="ai_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1ai" source="ai_main" target="ai_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1ai" source="ai_main" target="ai_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1ai" source="ai_main" target="ai_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1ai" source="ai_main" target="ai_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1ai" source="ai_main" target="ai_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-country" name="国家寿命数据模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0co" />
+        <mxCell id="1co" parent="0co" />
+        <mxCell id="country_title" value="国家寿命数据模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1co">
+          <mxGeometry x="540" y="20" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="country_actor" value="研究人员" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1co">
+          <mxGeometry x="70" y="260" width="80" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="country_boundary" value="国家寿命数据模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1co">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="country_main" value="寿命数据分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="country_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="country_uc1" value="查询国家数据" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="country_boundary">
+          <mxGeometry x="520" y="70" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="country_uc2" value="按年份筛选" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="country_boundary">
+          <mxGeometry x="520" y="180" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="country_uc3" value="国家对比分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="country_boundary">
+          <mxGeometry x="520" y="290" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="country_uc4" value="查看地理分布" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="country_boundary">
+          <mxGeometry x="520" y="400" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="country_uc5" value="查看趋势图表" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="country_boundary">
+          <mxGeometry x="520" y="510" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1co" source="country_actor" target="country_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1co" source="country_main" target="country_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1co" source="country_main" target="country_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1co" source="country_main" target="country_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1co" source="country_main" target="country_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="country_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1co" source="country_main" target="country_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-stat" name="统计分析模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0st" />
+        <mxCell id="1st" parent="0st" />
+        <mxCell id="stat_title" value="统计分析模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1st">
+          <mxGeometry x="560" y="20" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_actor" value="管理员" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1st">
+          <mxGeometry x="80" y="260" width="70" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_boundary" value="统计分析模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1st">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_main" value="统计分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_uc1" value="用户统计" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="520" y="70" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_uc2" value="健康指标统计" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="520" y="180" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_uc3" value="预测结果统计" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="520" y="290" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_uc4" value="风险等级分布" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="520" y="400" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_uc5" value="导出统计报表" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="stat_boundary">
+          <mxGeometry x="520" y="510" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1st" source="stat_actor" target="stat_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1st" source="stat_main" target="stat_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1st" source="stat_main" target="stat_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1st" source="stat_main" target="stat_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1st" source="stat_main" target="stat_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stat_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1st" source="stat_main" target="stat_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uc-research" name="科研分析模块用例图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0re" />
+        <mxCell id="1re" parent="0re" />
+        <mxCell id="research_title" value="科研分析模块用例图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1re">
+          <mxGeometry x="550" y="20" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="research_actor" value="科研人员" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" vertex="1" parent="1re">
+          <mxGeometry x="70" y="260" width="80" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="research_boundary" value="科研分析模块" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" parent="1re">
+          <mxGeometry x="230" y="90" width="1180" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="research_main" value="科研分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="research_boundary">
+          <mxGeometry x="120" y="280" width="170" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="research_uc1" value="数据集查询" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="research_boundary">
+          <mxGeometry x="520" y="70" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="research_uc2" value="特征变量分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="research_boundary">
+          <mxGeometry x="520" y="180" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="research_uc3" value="模型效果分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="research_boundary">
+          <mxGeometry x="520" y="290" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="research_uc4" value="相关性分析" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="research_boundary">
+          <mxGeometry x="520" y="400" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="research_uc5" value="导出科研结果" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="research_boundary">
+          <mxGeometry x="520" y="510" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;" edge="1" parent="1re" source="research_actor" target="research_main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1re" source="research_main" target="research_uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1re" source="research_main" target="research_uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1re" source="research_main" target="research_uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1re" source="research_main" target="research_uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="research_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1re" source="research_main" target="research_uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

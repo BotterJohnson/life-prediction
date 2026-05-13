@@ -1,0 +1,29 @@
+[
+  {
+    "age": 30,
+    "smoking": false,
+    "sbp": 120,
+    "activity_level": 50,
+    "bmi": 22.5,
+    "predicted_lifespan": 115.4,
+    "collected_at": "2026-02-01T13:39:06.142379"
+  },
+  {
+    "age": 30,
+    "smoking": false,
+    "sbp": 141,
+    "activity_level": 50,
+    "bmi": 25.4,
+    "predicted_lifespan": 108.8,
+    "collected_at": "2026-02-01T18:41:00.401044"
+  },
+  {
+    "age": 30,
+    "smoking": false,
+    "sbp": 120,
+    "activity_level": 50,
+    "bmi": 22.5,
+    "predicted_lifespan": 115.4,
+    "collected_at": "2026-02-01T18:57:24.830287"
+  }
+]
